@@ -34,7 +34,7 @@ A Python desktop application designed to help photography instructors **evaluate
 
 **Tech:** Python · Pillow · piexif · CustomTkinter · SQLite · Pandas
 
-> ✅ **v1.1.0 released**
+> ✅ **v1.2.2 released**
 
 </td>
 <td width="50%" valign="top">
